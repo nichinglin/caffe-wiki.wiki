@@ -1,0 +1,7 @@
+# Caffe Tutorial for beginer.
+This is a Caffe tutorial for beginer step by step.
+The first version of this I believe origins from Berkeley Vision and Learning Center, in the repo [BVLC/caffe](https://github.com/BVLC/caffe).
+
+1. install Caffe
+2. install GPU + CUDA + cudnn
+
