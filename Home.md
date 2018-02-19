@@ -5,3 +5,4 @@ The first version of this I believe origins from Berkeley Vision and Learning Ce
 1. install Caffe
 2. install GPU + CUDA + cudnn
 3. [caffe demo](http://demo.caffe.berkeleyvision.org/)
+4. Neural Networks Youtube [Welch Labs](https://www.youtube.com/watch?v=https://www.youtube.com/watch?v=GlcnxUlrtek)
