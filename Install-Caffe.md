@@ -24,7 +24,7 @@ CUDA_ARCH := -gencode arch=compute_20,code=sm_20 \
         -gencode arch=compute_61,code=sm_61 \
         -gencode arch=compute_61,code=compute_61
 BLAS := atlas
-// python 2.7
+# python 2.7
 PYTHON_INCLUDE := /usr/include/python2.7 \
                 /usr/lib/python2.7/dist-packages/numpy/core/include \
                 /usr/local/lib/python2.7/dist-packages/numpy/core/include
