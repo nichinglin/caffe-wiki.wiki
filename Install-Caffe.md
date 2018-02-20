@@ -50,6 +50,7 @@ cd ~/caffe
 make all
 make test
 make runtest
+make pycaffe
 ```
 you might see `passed` at the end.
 ## Testing import Caffe
