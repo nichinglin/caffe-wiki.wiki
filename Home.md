@@ -19,4 +19,4 @@ git clone https://github.com/nichinglin/caffe.git
 
 [Install caffe-GPU English](http://gear.github.io/2017-03-30-caffe-gpu-installation/)
 
-[Installation Caffe + Anaconda CPU](https://gist.github.com/arundasan91/b432cb011d1c45b65222d0fac5f9232c)
+[Installation Caffe-CPU Anaconda](https://gist.github.com/arundasan91/b432cb011d1c45b65222d0fac5f9232c)
