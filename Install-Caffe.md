@@ -40,7 +40,6 @@ Q ?= @
 ## Install python dependencies
 ```
 cd ~/caffe/python
-for req in $(cat requirements.txt); do pip install $req; done
 pip install -r requirements.txt
 ```
 
