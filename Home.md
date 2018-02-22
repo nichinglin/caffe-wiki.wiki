@@ -11,3 +11,10 @@ git clone https://github.com/nichinglin/caffe.git
 2. install GPU + CUDA + cudnn
 3. [caffe demo](http://demo.caffe.berkeleyvision.org/)
 4. Neural Networks Youtube [(Welch Labs)](https://www.youtube.com/watch?v=https://www.youtube.com/watch?v=GlcnxUlrtek)
+
+## reference
+[Caffe GPU install Chinese](http://darren1231.pixnet.net/blog/post/330918563-caffe-%E5%AE%89%E8%A3%9D%E6%95%99%E5%AD%B8-gpu-%E7%89%88%E6%9C%AC---nvidia1070-ubuntu14.04)
+
+[Caffe installation official website](http://caffe.berkeleyvision.org/installation.html#compilation)
+
+[Install caffe-GPU English](http://gear.github.io/2017-03-30-caffe-gpu-installation/)
