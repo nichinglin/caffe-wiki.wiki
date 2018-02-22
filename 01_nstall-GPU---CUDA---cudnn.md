@@ -1,9 +1,9 @@
 # Install GPU + CUDA + cudnn
 
-I'm using ubuntu16.04 + GTX950m + CUDA8.0 + cudnn5.0
+I'm using **ubuntu16.04** + **GTX950m** + **CUDA8.0** + **cudnn5.0**
 
 ## Install GPU driver
-I'm using nvidia-387 driver. Checking which driver is better on your machine try `ubuntu-drivers devices`. Also check whather if the driver can be used for Caffe, and CUDA.
+I'm using **nvidia-387 driver**. Checking which driver is better on your machine try `ubuntu-drivers devices`. Also check whather if the driver can be used for Caffe, and CUDA.
 ``` 
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
