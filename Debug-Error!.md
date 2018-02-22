@@ -14,7 +14,7 @@ Traceback (most recent call last):
  File "/home/lin/.local/lib/python2.7/site-packages/matplotlib/__init__.py, line 124, in <module>
   from . import cbook
 ```
-### Solution
+#### Solution
 If you got error message when running below's text
 
 ```python -c "import matplotlib; print(matplotlib.__version__)"```
