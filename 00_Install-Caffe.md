@@ -1,7 +1,3 @@
-## Download Caffe Folder with Git
-``` 
-git clone https://github.com/nichinglin/caffe.git
-```
 ## Edit the configuration file of Caffe
 ```
 cd caffe
@@ -51,10 +47,11 @@ make test
 make runtest
 make pycaffe
 ```
-you might see `passed` at the end.
+you might see **`==Passed==`** at the end.
 ## Testing import Caffe
 ```
-python
-import Caffe
+export CAFFE_ROOT=/home/lin/caffe/
+export PYTHONPATH=/home/lin/caffe/python:$PYTHONPATH
+python -c "import caffe"
 ```
 If you didn'y get any error when importing Caffe. You are good to start.
