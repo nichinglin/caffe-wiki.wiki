@@ -6,6 +6,7 @@ The first version of this I believe origins from Berkeley Vision and Learning Ce
 ``` 
 git clone https://github.com/nichinglin/caffe.git
 ```
+## Tutorial
 1. install Caffe
 2. install GPU + CUDA + cudnn
 3. [caffe demo](http://demo.caffe.berkeleyvision.org/)
